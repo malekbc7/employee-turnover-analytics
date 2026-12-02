@@ -104,7 +104,6 @@ Priority should go by expected cost, that is the probability multiplied by what 
 - README.md
 - Employee_Turnover_Analytics.ipynb
 - HR_comma_sep.csv
-- requirements.txt
 
 ## How to run
 
